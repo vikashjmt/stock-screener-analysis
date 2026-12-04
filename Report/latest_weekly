@@ -1,15 +1,8 @@
 
-1) Screener file: /home/runner/work/stock-screener-analysis/stock-screener-analysis/data/weekly_first_time_10_21_50_200/2026.11.28.csv
+1) Screener file: /home/runner/work/stock-screener-analysis/stock-screener-analysis/data/weekly_first_time_10_21_50_200/2026.12.05.csv
 
 
-2 interval ago on 16-11-2026, new stocks found:
-    1. FORCEMOT:
-    2. BLSE:
-    3. BHARTIHEXA:
-    4. CEIGALL:
-    5. STYLEBAAZA:
-
-1 interval ago on 23-11-2026, new stocks found:
+2 interval ago on 23-11-2026, new stocks found:
     1. ALEMBICLTD:
     2. SHARDAMOTR:
     3. LICHSGFIN:
@@ -17,7 +10,11 @@
     5. ULTRACEMCO:
     6. INDGN:
 
-2) Screener file: /home/runner/work/stock-screener-analysis/stock-screener-analysis/data/monthly_candle_crossed_200ema_and_close_greater_than_52_weeks_high/2026.11.28.csv
+1 interval ago on 30-11-2026, new stocks found:
+    1. HINDOILEXP:
+    2. CANTABIL:
+
+2) Screener file: /home/runner/work/stock-screener-analysis/stock-screener-analysis/data/monthly_candle_crossed_200ema_and_close_greater_than_52_weeks_high/2026.12.05.csv
 
 
 2 interval ago on 01-10-2026, new stocks found:
@@ -27,34 +24,25 @@
 1 interval ago on 02-11-2026, new stocks found:
     1. TEXINFRA:
 
-3) Screener file: /home/runner/work/stock-screener-analysis/stock-screener-analysis/data/monthly_candle_crossed_200ema/2026.11.28.csv
+3) Screener file: /home/runner/work/stock-screener-analysis/stock-screener-analysis/data/monthly_candle_crossed_200ema/2026.12.05.csv
 
 
-2 interval ago on 01-10-2026, new stocks found:
-    1. BODALCHEM:
-    2. ALGOQUANT:
-    3. VARROC:
-    4. SPECTRUM:
-    5. PAYTM:
-    6. CYIENTDLM:
-
-1 interval ago on 02-11-2026, new stocks found:
+2 interval ago on 02-11-2026, new stocks found:
     1. ELANTAS:
     2. MARSONS:
     3. KROSS:
     4. SHANTIGOLD:
 
-4) Screener file: /home/runner/work/stock-screener-analysis/stock-screener-analysis/data/multi_Year_top_breakout_current_month/2026.11.28.csv
+1 interval ago on 01-12-2026, new stocks found:
+    1. STLNETWORK:
+
+4) Screener file: /home/runner/work/stock-screener-analysis/stock-screener-analysis/data/multi_Year_top_breakout_current_month/2026.12.05.csv
 
 
-5) Screener file: /home/runner/work/stock-screener-analysis/stock-screener-analysis/data/stocks-consolidating-above-10wema/2026.11.28.csv
+5) Screener file: /home/runner/work/stock-screener-analysis/stock-screener-analysis/data/stocks-consolidating-above-10wema/2026.12.05.csv
 
 
-2 interval ago on 16-11-2026, new stocks found:
-    1. PNB:
-    2. FSL:
-
-1 interval ago on 23-11-2026, new stocks found:
+2 interval ago on 23-11-2026, new stocks found:
     1. TATAELXSI:
     2. FEDERALBNK:
     3. TCS:
@@ -62,5 +50,8 @@
     5. LTTS:
     6. ICICIBANK:
 
-6) Screener file: /home/runner/work/stock-screener-analysis/stock-screener-analysis/data/earning-suprises/2026.11.28.csv
+1 interval ago on 30-11-2026, new stocks found:
+    1. IGIL:
+
+6) Screener file: /home/runner/work/stock-screener-analysis/stock-screener-analysis/data/earning-suprises/2026.12.05.csv
 
