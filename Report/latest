@@ -1,107 +1,118 @@
 
-1) Screener file: /home/runner/work/stock-screener-analysis/stock-screener-analysis/data/above_10ema_for_a_month/2026.12.05.csv
+1) Screener file: /home/runner/work/stock-screener-analysis/stock-screener-analysis/data/above_10ema_for_a_month/2026.12.08.csv
 
 
-1 interval ago on 04-12-2026, new stocks found:
-    1. JLHL:
-    2. INDGN:
-    3. GLENMARK:
-    4. DLF:
-    5. MANKIND:
+1 interval ago on 07-12-2026, new stocks found:
+    1. ACUTAAS:
+    2. SUDEEPPHRM:
+    3. GLAND:
+    4. FORCEMOT:
+    5. ICIL:
+    6. AARTIPHARM:
 
-2) Screener file: /home/runner/work/stock-screener-analysis/stock-screener-analysis/data/most-of-the-days-above-10-ema/2026.12.05.csv
-
-
-3) Screener file: /home/runner/work/stock-screener-analysis/stock-screener-analysis/data/all_emas_in_daily_weekly_monthly_trending/2026.12.05.csv
+2) Screener file: /home/runner/work/stock-screener-analysis/stock-screener-analysis/data/most-of-the-days-above-10-ema/2026.12.08.csv
 
 
-1 interval ago on 04-12-2026, new stocks found:
-    1. KOLTEPATIL:
-    2. KSHINTL:
-
-4) Screener file: /home/runner/work/stock-screener-analysis/stock-screener-analysis/data/crossed-200-ema-and-gone-bullish/2026.12.05.csv
+3) Screener file: /home/runner/work/stock-screener-analysis/stock-screener-analysis/data/all_emas_in_daily_weekly_monthly_trending/2026.12.08.csv
 
 
-1 interval ago on 04-12-2026, new stocks found:
-    1. RENTOMOJO:
-    2. CANTABIL:
-    3. LTTS:
+1 interval ago on 07-12-2026, new stocks found:
+    1. DATAPATTNS:
+    2. ARTEMISMED:
+    3. CHOICEIN:
+    4. PPLPHARMA:
+    5. HATSUN:
 
-5) Screener file: /home/runner/work/stock-screener-analysis/stock-screener-analysis/data/bullish-stocks-respecting-10ema/2026.12.05.csv
-
-
-1 interval ago on 04-12-2026, new stocks found:
-    1. PGHL:
-    2. SMSPHARMA:
-    3. DOMS:
-
-6) Screener file: /home/runner/work/stock-screener-analysis/stock-screener-analysis/data/price-crossed-above-10-ema-and-10-21-50-150-200-sequence-12/2026.12.05.csv
+4) Screener file: /home/runner/work/stock-screener-analysis/stock-screener-analysis/data/crossed-200-ema-and-gone-bullish/2026.12.08.csv
 
 
-1 interval ago on 04-12-2026, new stocks found:
-    1. PARAGMILK:
-    2. APLLTD:
-    3. VRLLOG:
-    4. ARVSMART:
+1 interval ago on 07-12-2026, new stocks found:
+    1. MMFL:
+    2. UNOMINDA:
+    3. ITCHOTELS:
 
-7) Screener file: /home/runner/work/stock-screener-analysis/stock-screener-analysis/data/stocks-cross-10-ema-20-days-ago-and-continuing-above-it/2026.12.05.csv
-
-
-1 interval ago on 04-12-2026, new stocks found:
-    1. AETHER:
-    2. FILATEX:
-
-8) Screener file: /home/runner/work/stock-screener-analysis/stock-screener-analysis/data/highest-price-in-last-3-months-and-bullish-character/2026.12.05.csv
+5) Screener file: /home/runner/work/stock-screener-analysis/stock-screener-analysis/data/bullish-stocks-respecting-10ema/2026.12.08.csv
 
 
-1 interval ago on 04-12-2026, new stocks found:
-    1. RPEL:
+1 interval ago on 07-12-2026, new stocks found:
+    1. ABB:
+    2. RKFORGE:
+    3. PPLPHARMA:
+    4. QUESS:
+    5. HATSUN:
+    6. WIPRO:
+    7. LTTS:
 
-9) Screener file: /home/runner/work/stock-screener-analysis/stock-screener-analysis/data/stocks-above-10-21-50-200-first-time-in-a-month/2026.12.05.csv
-
-
-1 interval ago on 04-12-2026, new stocks found:
-    1. SETL:
-    2. ONEPOINT:
-    3. BALRAMCHIN:
-    4. HMAAGRO:
-
-10) Screener file: /home/runner/work/stock-screener-analysis/stock-screener-analysis/data/copy-peak-obv-52weeks-high-79/2026.12.05.csv
+6) Screener file: /home/runner/work/stock-screener-analysis/stock-screener-analysis/data/price-crossed-above-10-ema-and-10-21-50-150-200-sequence-12/2026.12.08.csv
 
 
-1 interval ago on 04-12-2026, new stocks found:
-    1. FLUOROCHEM:
-    2. CCAVENUE:
-    3. PARAGMILK:
-    4. GROWW:
+1 interval ago on 07-12-2026, new stocks found:
+    1. PVRINOX:
 
-11) Screener file: /home/runner/work/stock-screener-analysis/stock-screener-analysis/data/high-obv-reversal-stocks/2026.12.05.csv
+7) Screener file: /home/runner/work/stock-screener-analysis/stock-screener-analysis/data/stocks-cross-10-ema-20-days-ago-and-continuing-above-it/2026.12.08.csv
 
 
-1 interval ago on 04-12-2026, new stocks found:
-    1. SREEL:
-    2. FCL:
+1 interval ago on 07-12-2026, new stocks found:
+    1. TIPSMUSIC:
 
-12) Screener file: /home/runner/work/stock-screener-analysis/stock-screener-analysis/data/highest-volume-in-last-3-years/2026.12.05.csv
-
-
-13) Screener file: /home/runner/work/stock-screener-analysis/stock-screener-analysis/data/10-ema-crossed-after-getting-support-from-50-ema/2026.12.05.csv
+8) Screener file: /home/runner/work/stock-screener-analysis/stock-screener-analysis/data/highest-price-in-last-3-months-and-bullish-character/2026.12.08.csv
 
 
-1 interval ago on 04-12-2026, new stocks found:
-    1. STLNETWORK:
-    2. VARROC:
-    3. KSHINTL:
-    4. CMLL:
+1 interval ago on 07-12-2026, new stocks found:
+    1. DRREDDY:
+    2. TATAELXSI:
+    3. BBOX:
+    4. SYNGENE:
 
-14) Screener file: /home/runner/work/stock-screener-analysis/stock-screener-analysis/data/3-months-high-crossed-today/2026.12.05.csv
-
-
-1 interval ago on 04-12-2026, new stocks found:
-    1. PARAGMILK:
-
-15) Screener file: /home/runner/work/stock-screener-analysis/stock-screener-analysis/data/trending-10-21-50-200/2026.12.05.csv
+9) Screener file: /home/runner/work/stock-screener-analysis/stock-screener-analysis/data/stocks-above-10-21-50-200-first-time-in-a-month/2026.12.08.csv
 
 
-1 interval ago on 04-12-2026 3:15 pm, new stocks found:
-    1. ANURAS:
+1 interval ago on 07-12-2026, new stocks found:
+    1. STYLAMIND:
+
+10) Screener file: /home/runner/work/stock-screener-analysis/stock-screener-analysis/data/copy-peak-obv-52weeks-high-79/2026.12.08.csv
+
+
+1 interval ago on 07-12-2026, new stocks found:
+    1. STARHEALTH:
+    2. LAURUSLABS:
+    3. ORCHPHARMA:
+    4. AVADHSUGAR:
+    5. GCSL:
+    6. RACLGEAR:
+    7. SANATHAN:
+    8. SHALPAINTS:
+    9. PERSISTENT:
+    10. COHANCE:
+    11. JYOTICNC:
+    12. CORONA:
+
+11) Screener file: /home/runner/work/stock-screener-analysis/stock-screener-analysis/data/high-obv-reversal-stocks/2026.12.08.csv
+
+
+1 interval ago on 07-12-2026, new stocks found:
+    1. OAL:
+
+12) Screener file: /home/runner/work/stock-screener-analysis/stock-screener-analysis/data/highest-volume-in-last-3-years/2026.12.08.csv
+
+
+13) Screener file: /home/runner/work/stock-screener-analysis/stock-screener-analysis/data/10-ema-crossed-after-getting-support-from-50-ema/2026.12.08.csv
+
+
+1 interval ago on 07-12-2026, new stocks found:
+    1. VEDPOWER:
+
+14) Screener file: /home/runner/work/stock-screener-analysis/stock-screener-analysis/data/3-months-high-crossed-today/2026.12.08.csv
+
+
+1 interval ago on 07-12-2026, new stocks found:
+    1. RACLGEAR:
+    2. BANKINDIA:
+    3. SYNGENE:
+
+15) Screener file: /home/runner/work/stock-screener-analysis/stock-screener-analysis/data/trending-10-21-50-200/2026.12.08.csv
+
+
+1 interval ago on 07-12-2026 3:15 pm, new stocks found:
+    1. CANTABIL:
+    2. RAYMOND:
