@@ -1,0 +1,63 @@
+
+1) Screener file: /home/runner/work/stock-screener-analysis/stock-screener-analysis/data/weekly_first_time_10_21_50_200/2026.12.12.csv
+
+
+2 interval ago on 30-11-2026, new stocks found:
+    1. HINDOILEXP:
+    2. CANTABIL:
+
+1 interval ago on 07-12-2026, new stocks found:
+    1. BEL:
+    2. AGIIL:
+    3. CDSL:
+    4. HDFCAMC:
+    5. AKUMS:
+    6. LGEINDIA:
+
+2) Screener file: /home/runner/work/stock-screener-analysis/stock-screener-analysis/data/monthly_candle_crossed_200ema_and_close_greater_than_52_weeks_high/2026.12.12.csv
+
+
+2 interval ago on 01-10-2026, new stocks found:
+    1. KROSS:
+    2. SHANTIGOLD:
+
+1 interval ago on 02-11-2026, new stocks found:
+    1. TEXINFRA:
+
+3) Screener file: /home/runner/work/stock-screener-analysis/stock-screener-analysis/data/monthly_candle_crossed_200ema/2026.12.12.csv
+
+
+2 interval ago on 02-11-2026, new stocks found:
+    1. ELANTAS:
+    2. MARSONS:
+    3. KROSS:
+    4. SHANTIGOLD:
+
+1 interval ago on 01-12-2026, new stocks found:
+    1. STLNETWORK:
+
+4) Screener file: /home/runner/work/stock-screener-analysis/stock-screener-analysis/data/multi_Year_top_breakout_current_month/2026.12.12.csv
+
+
+5) Screener file: /home/runner/work/stock-screener-analysis/stock-screener-analysis/data/stocks-consolidating-above-10wema/2026.12.12.csv
+
+
+2 interval ago on 30-11-2026, new stocks found:
+    1. IGIL:
+
+1 interval ago on 07-12-2026, new stocks found:
+    1. KPRMILL:
+    2. APOLLOHOSP:
+    3. INDIGO:
+    4. AUROPHARMA:
+    5. GLAND:
+    6. JSWSTEEL:
+    7. DIVISLAB:
+    8. ADANIPORTS:
+    9. SANSERA:
+    10. ABDL:
+    11. ITCHOTELS:
+    12. VEDPOWER:
+
+6) Screener file: /home/runner/work/stock-screener-analysis/stock-screener-analysis/data/earning-suprises/2026.12.12.csv
+
