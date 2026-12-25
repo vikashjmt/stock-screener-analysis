@@ -1,0 +1,69 @@
+
+1) Screener file: /home/runner/work/stock-screener-analysis/stock-screener-analysis/data/weekly_first_time_10_21_50_200/2026.12.25.csv
+
+
+2 interval ago on 14-12-2026, new stocks found:
+    1. JUBLPHARMA:
+    2. MARSONS:
+    3. TIMETECHNO:
+    4. ROLEXRINGS:
+
+1 interval ago on 21-12-2026, new stocks found:
+    1. PVRINOX:
+    2. FSL:
+    3. LOTUSDEV:
+
+2) Screener file: /home/runner/work/stock-screener-analysis/stock-screener-analysis/data/monthly_candle_crossed_200ema_and_close_greater_than_52_weeks_high/2026.12.25.csv
+
+
+2 interval ago on 01-10-2026, new stocks found:
+    1. KROSS:
+
+1 interval ago on 02-11-2026, new stocks found:
+    1. TEXINFRA:
+
+3) Screener file: /home/runner/work/stock-screener-analysis/stock-screener-analysis/data/monthly_candle_crossed_200ema/2026.12.25.csv
+
+
+2 interval ago on 02-11-2026, new stocks found:
+    1. ELANTAS:
+    2. MARSONS:
+    3. KROSS:
+
+1 interval ago on 01-12-2026, new stocks found:
+    1. STLNETWORK:
+
+4) Screener file: /home/runner/work/stock-screener-analysis/stock-screener-analysis/data/multi_Year_top_breakout_current_month/2026.12.25.csv
+
+
+5) Screener file: /home/runner/work/stock-screener-analysis/stock-screener-analysis/data/stocks-consolidating-above-10wema/2026.12.25.csv
+
+
+2 interval ago on 14-12-2026, new stocks found:
+    1. CANBK:
+    2. HDFCAMC:
+    3. CRAFTSMAN:
+    4. KALYANKJIL:
+    5. MEDANTA:
+    6. BHEL:
+    7. IOC:
+    8. ANURAS:
+    9. BAJAJHLDNG:
+    10. COROMANDEL:
+    11. BANKINDIA:
+    12. HONASA:
+    13. HINDUNILVR:
+    14. AXISBANK:
+    15. ZENTEC:
+    16. MOTHERSON:
+    17. FLUOROCHEM:
+    18. TRIDENT:
+    19. ANTHEM:
+    20. FRACTAL:
+    21. URBANCO:
+
+1 interval ago on 21-12-2026, new stocks found:
+    1. ABREL:
+
+6) Screener file: /home/runner/work/stock-screener-analysis/stock-screener-analysis/data/earning-suprises/2026.12.25.csv
+
