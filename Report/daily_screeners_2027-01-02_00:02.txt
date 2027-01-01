@@ -1,0 +1,102 @@
+
+1) Screener file: /home/runner/work/stock-screener-analysis/stock-screener-analysis/data/above_10ema_for_a_month/2027.01.02.csv
+
+
+2) Screener file: /home/runner/work/stock-screener-analysis/stock-screener-analysis/data/most-of-the-days-above-10-ema/2027.01.02.csv
+
+
+1 interval ago on 01-01-2027, new stocks found:
+    1. RKFORGE:
+    2. MANKIND:
+
+3) Screener file: /home/runner/work/stock-screener-analysis/stock-screener-analysis/data/all_emas_in_daily_weekly_monthly_trending/2027.01.02.csv
+
+
+1 interval ago on 01-01-2027, new stocks found:
+    1. MEESHO:
+    2. TIMETECHNO:
+
+4) Screener file: /home/runner/work/stock-screener-analysis/stock-screener-analysis/data/crossed-200-ema-and-gone-bullish/2027.01.02.csv
+
+
+1 interval ago on 01-01-2027, new stocks found:
+    1. KITEX:
+    2. SYSTMTXC:
+
+5) Screener file: /home/runner/work/stock-screener-analysis/stock-screener-analysis/data/bullish-stocks-respecting-10ema/2027.01.02.csv
+
+
+1 interval ago on 01-01-2027, new stocks found:
+    1. MEESHO:
+    2. ZETWERK:
+    3. EDELALTS:
+    4. LALBABA:
+
+6) Screener file: /home/runner/work/stock-screener-analysis/stock-screener-analysis/data/price-crossed-above-10-ema-and-10-21-50-150-200-sequence-12/2027.01.02.csv
+
+
+1 interval ago on 31-12-2026, new stocks found:
+    1. SONACOMS:
+    2. 360ONE:
+    3. ORIENTHOT:
+    4. BIOCON:
+
+7) Screener file: /home/runner/work/stock-screener-analysis/stock-screener-analysis/data/stocks-cross-10-ema-20-days-ago-and-continuing-above-it/2027.01.02.csv
+
+
+8) Screener file: /home/runner/work/stock-screener-analysis/stock-screener-analysis/data/highest-price-in-last-3-months-and-bullish-character/2027.01.02.csv
+
+
+1 interval ago on 01-01-2027, new stocks found:
+    1. PPLPHARMA:
+
+9) Screener file: /home/runner/work/stock-screener-analysis/stock-screener-analysis/data/stocks-above-10-21-50-200-first-time-in-a-month/2027.01.02.csv
+
+
+1 interval ago on 01-01-2027, new stocks found:
+    1. SSWL:
+
+10) Screener file: /home/runner/work/stock-screener-analysis/stock-screener-analysis/data/copy-peak-obv-52weeks-high-79/2027.01.02.csv
+
+
+1 interval ago on 01-01-2027, new stocks found:
+    1. ASKAUTOLTD:
+    2. ETERNAL:
+    3. PWL:
+    4. FORCEMOT:
+    5. BEML:
+    6. EICHERMOT:
+    7. INDOCO:
+    8. TIMETECHNO:
+    9. ZOTA:
+    10. ITCHOTELS:
+
+11) Screener file: /home/runner/work/stock-screener-analysis/stock-screener-analysis/data/high-obv-reversal-stocks/2027.01.02.csv
+
+
+1 interval ago on 01-01-2027, new stocks found:
+    1. TI:
+    2. SUNTV:
+    3. SGMART:
+
+12) Screener file: /home/runner/work/stock-screener-analysis/stock-screener-analysis/data/highest-volume-in-last-3-years/2027.01.02.csv
+
+
+13) Screener file: /home/runner/work/stock-screener-analysis/stock-screener-analysis/data/10-ema-crossed-after-getting-support-from-50-ema/2027.01.02.csv
+
+
+1 interval ago on 01-01-2027, new stocks found:
+    1. KDDL:
+    2. UDS:
+    3. RPEL:
+    4. MILKYMIST:
+
+14) Screener file: /home/runner/work/stock-screener-analysis/stock-screener-analysis/data/3-months-high-crossed-today/2027.01.02.csv
+
+
+1 interval ago on 01-01-2027, new stocks found:
+    1. IVALUE:
+    2. EMAMILTD:
+
+15) Screener file: /home/runner/work/stock-screener-analysis/stock-screener-analysis/data/trending-10-21-50-200/2027.01.02.csv
+
